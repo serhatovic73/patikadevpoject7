@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    margin-left:20px;
+    color: rgb(88, 87, 87);
+    font-size: 20px;
+}
+header{
+    max-width: 100%;
+    padding: 20px;
+    height: 70px;
+    margin:20px 40px;
+}
+.sign-in-button{
+    background-color:rgb(61, 126, 248);
+    padding: 8px;
+    border-radius: 3px;
+    color: white;
+    border: none;
+    width: 100px;
+    height: 35px;
+    font-size:18px ;
+    margin:4px;
+}
+header img{
+    max-width: 30px;
+    margin-top: 5px;
+}
+header article{
+    float:left;
+    text-align: center;
+    margin: auto;
+}
+header .article-1{
+    margin-top:18px ;
+}
+header .article-2{
+    float: right;
+}
+.clear{
+    clear: both;
+}
+main{
+    text-align: center;
+    width: 100%;
+    margin: 220px auto;
+}
+main article{
+  margin-bottom: 30px;
+  text-align: center;
+}
+main .logo img{
+   width: 400px;
+}
+main .search{
+    width: 100%;
+}
+main .search-container{ 
+    width: 600px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 20px;
+     border: 0.5px solid rgb(211, 206, 206);
+
+
+}
+main .search-container svg:first-child{
+    float: left;
+}
+main .search-container svg:last-child{
+    float: right;
+}
+main .search-container input{
+    all: unset;
+    width: 520px;
+    height: 23px;
+    
+}
+main .buttons button{
+    background-color:rgb(232, 234, 236);
+    padding: 10px;
+    border-radius: 4px;
+    color: rgb(105, 103, 103);
+    border: none;
+    max-width: 200px;
+    height: 40px;
+    font-size:18px ;    
+}
+footer{
+        background-color:rgb(232, 234, 236);
+        width: 100%;
+        padding: 20px;
+        
+}
+footer article{
+    float: left;
+    margin: auto;
+    padding:0 80px;
+}
+footer .f-art-2{
+    float: right;
+}
+button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: 1px solid rgb(185, 180, 180);
+}
+.buttons button:hover{
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: 1px solid rgb(185, 180, 180);
+}
